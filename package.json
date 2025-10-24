@@ -1,0 +1,59 @@
+{
+  "name": "fix-iframe-history",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Iframe历史管理系统 - 解决React+Ant Design+UmiJS项目中的iframe历史记录问题",
+  "scripts": {
+    "build:dev": "cross-env UMI_ENV=development max build",
+    "build:prod": "cross-env UMI_ENV=production max build",
+    "dev": "cross-env UMI_ENV=development max dev",
+    "format": "prettier --cache --write .",
+    "postinstall": "max setup",
+    "lint-staged": "lint-staged",
+    "prepare": "husky",
+    "serve": "http-server ./dist",
+    "setup": "max setup",
+    "start": "npm run dev",
+    "verify-commit": "max verify-commit",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": [
+      "prettier --write"
+    ],
+    "*.{json,md,less,css}": [
+      "prettier --write"
+    ]
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.2.6",
+    "@ant-design/pro-components": "^2.6.43",
+    "@umijs/plugins": "^4.0.1",
+    "antd": "^5.12.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.3.3",
+    "@umijs/max": "^4.0.87",
+    "prettier": "^3.1.1",
+    "prettier-plugin-organize-imports": "^3.2.4",
+    "prettier-plugin-packagejson": "^2.4.6",
+    "eslint": "^8.56.0",
+    "vitest": "^1.1.0",
+    "@vitest/ui": "^1.1.0",
+    "jsdom": "^23.0.1",
+    "cross-env": "^7.0.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^13.2.0",
+    "http-server": "^14.1.1"
+  },
+  "packageManager": "pnpm@10.17.1+sha512.17c560fca4867ae9473a3899ad84a88334914f379be46d455cbf92e5cf4b39d34985d452d2583baf19967fa76cb5c17bc9e245529d0b98745721aa7200ecaf7a",
+  "engines": {
+    "node": "> 18.0.0"
+  }
+}

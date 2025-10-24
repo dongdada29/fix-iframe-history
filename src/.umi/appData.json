@@ -1,0 +1,2527 @@
+{
+  "cwd": "/Users/a1234/www/fix-iframe-history",
+  "pkg": {
+    "name": "fix-iframe-history",
+    "private": true,
+    "version": "1.0.0",
+    "description": "Iframe历史管理系统 - 解决React+Ant Design+UmiJS项目中的iframe历史记录问题",
+    "scripts": {
+      "build:dev": "cross-env UMI_ENV=development max build",
+      "build:prod": "cross-env UMI_ENV=production max build",
+      "dev": "cross-env UMI_ENV=development max dev",
+      "format": "prettier --cache --write .",
+      "postinstall": "max setup",
+      "lint-staged": "lint-staged",
+      "prepare": "husky",
+      "serve": "http-server ./dist",
+      "setup": "max setup",
+      "start": "npm run dev",
+      "verify-commit": "max verify-commit",
+      "test": "vitest",
+      "test:ui": "vitest --ui",
+      "test:run": "vitest run"
+    },
+    "lint-staged": {
+      "*.{js,jsx,ts,tsx}": [
+        "prettier --write"
+      ],
+      "*.{json,md,less,css}": [
+        "prettier --write"
+      ]
+    },
+    "dependencies": {
+      "@ant-design/icons": "^5.2.6",
+      "@ant-design/pro-components": "^2.6.43",
+      "@umijs/plugins": "^4.0.1",
+      "antd": "^5.12.8",
+      "react": "^18.2.0",
+      "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+      "@types/react": "^18.2.45",
+      "@types/react-dom": "^18.2.18",
+      "typescript": "^5.3.3",
+      "@umijs/max": "^4.0.87",
+      "prettier": "^3.1.1",
+      "prettier-plugin-organize-imports": "^3.2.4",
+      "prettier-plugin-packagejson": "^2.4.6",
+      "eslint": "^8.56.0",
+      "vitest": "^1.1.0",
+      "@vitest/ui": "^1.1.0",
+      "jsdom": "^23.0.1",
+      "cross-env": "^7.0.3",
+      "husky": "^9.1.7",
+      "lint-staged": "^13.2.0",
+      "http-server": "^14.1.1"
+    },
+    "packageManager": "pnpm@10.17.1+sha512.17c560fca4867ae9473a3899ad84a88334914f379be46d455cbf92e5cf4b39d34985d452d2583baf19967fa76cb5c17bc9e245529d0b98745721aa7200ecaf7a",
+    "engines": {
+      "node": "> 18.0.0"
+    }
+  },
+  "pkgPath": "/Users/a1234/www/fix-iframe-history/package.json",
+  "plugins": {
+    "./node_modules/.pnpm/@umijs+core@4.5.3/node_modules/@umijs/core/dist/service/servicePlugin": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "preset",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+core@4.5.3/node_modules/@umijs/core/dist/service/servicePlugin.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+core@4.5.3/node_modules/@umijs/core/dist/service/servicePlugin",
+      "key": "servicePlugin"
+    },
+    "@umijs/preset-umi": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 5
+      },
+      "enableBy": "register",
+      "type": "preset",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/index.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "@umijs/preset-umi",
+      "key": "umi"
+    },
+    "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/preset": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "register",
+      "type": "preset",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/preset.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/preset",
+      "key": "preset"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/registerMethods": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            0
+          ]
+        },
+        "register": 8
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/registerMethods.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/registerMethods",
+      "key": "registerMethods"
+    },
+    "@umijs/did-you-know": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            1
+          ]
+        },
+        "register": 3
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+did-you-know@1.0.4/node_modules/@umijs/did-you-know/dist/plugin.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "@umijs/did-you-know",
+      "key": "umijsDidYouKnow"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/404/404": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyRoutes": [
+            0
+          ]
+        },
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/404/404.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/404/404",
+      "key": "404"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev",
+      "key": "aiDev"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/appData/appData": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            21
+          ]
+        },
+        "register": 17
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/appData/appData.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/appData/appData",
+      "key": "appData"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/appData/umiInfo": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/appData/umiInfo.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/appData/umiInfo",
+      "key": "umiInfo"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/check/check": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "onCheckConfig": [
+            1
+          ],
+          "onCheck": [
+            1
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/check/check.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/check/check",
+      "key": "check"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/check/babel722": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "onCheck": [
+            0
+          ]
+        },
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/check/babel722.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/check/babel722",
+      "key": "babel722"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting",
+      "key": "codeSplitting"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            0
+          ]
+        },
+        "register": 5
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins",
+      "key": "configPlugins"
+    },
+    "virtual: config-title": {
+      "id": "virtual: config-title",
+      "key": "title",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-styles": {
+      "id": "virtual: config-styles",
+      "key": "styles",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-scripts": {
+      "id": "virtual: config-scripts",
+      "key": "scripts",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-routes": {
+      "id": "virtual: config-routes",
+      "key": "routes",
+      "config": {
+        "onChange": "regenerateTmpFiles"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-routeLoader": {
+      "id": "virtual: config-routeLoader",
+      "key": "routeLoader",
+      "config": {
+        "default": {
+          "moduleType": "esm"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-reactRouter5Compat": {
+      "id": "virtual: config-reactRouter5Compat",
+      "key": "reactRouter5Compat",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-presets": {
+      "id": "virtual: config-presets",
+      "key": "presets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-plugins": {
+      "id": "virtual: config-plugins",
+      "key": "plugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-npmClient": {
+      "id": "virtual: config-npmClient",
+      "key": "npmClient",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mountElementId": {
+      "id": "virtual: config-mountElementId",
+      "key": "mountElementId",
+      "config": {
+        "default": "root"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-metas": {
+      "id": "virtual: config-metas",
+      "key": "metas",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-links": {
+      "id": "virtual: config-links",
+      "key": "links",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-historyWithQuery": {
+      "id": "virtual: config-historyWithQuery",
+      "key": "historyWithQuery",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-history": {
+      "id": "virtual: config-history",
+      "key": "history",
+      "config": {
+        "default": {
+          "type": "browser"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-headScripts": {
+      "id": "virtual: config-headScripts",
+      "key": "headScripts",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-esbuildMinifyIIFE": {
+      "id": "virtual: config-esbuildMinifyIIFE",
+      "key": "esbuildMinifyIIFE",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-conventionRoutes": {
+      "id": "virtual: config-conventionRoutes",
+      "key": "conventionRoutes",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-conventionLayout": {
+      "id": "virtual: config-conventionLayout",
+      "key": "conventionLayout",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-base": {
+      "id": "virtual: config-base",
+      "key": "base",
+      "config": {
+        "default": "/"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-analyze": {
+      "id": "virtual: config-analyze",
+      "key": "analyze",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-writeToDisk": {
+      "id": "virtual: config-writeToDisk",
+      "key": "writeToDisk",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-transformRuntime": {
+      "id": "virtual: config-transformRuntime",
+      "key": "transformRuntime",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-theme": {
+      "id": "virtual: config-theme",
+      "key": "theme",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-targets": {
+      "id": "virtual: config-targets",
+      "key": "targets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-svgr": {
+      "id": "virtual: config-svgr",
+      "key": "svgr",
+      "config": {
+        "default": {}
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-svgo": {
+      "id": "virtual: config-svgo",
+      "key": "svgo",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-stylusLoader": {
+      "id": "virtual: config-stylusLoader",
+      "key": "stylusLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-styleLoader": {
+      "id": "virtual: config-styleLoader",
+      "key": "styleLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-srcTranspilerOptions": {
+      "id": "virtual: config-srcTranspilerOptions",
+      "key": "srcTranspilerOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-srcTranspiler": {
+      "id": "virtual: config-srcTranspiler",
+      "key": "srcTranspiler",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-sassLoader": {
+      "id": "virtual: config-sassLoader",
+      "key": "sassLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-runtimePublicPath": {
+      "id": "virtual: config-runtimePublicPath",
+      "key": "runtimePublicPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-purgeCSS": {
+      "id": "virtual: config-purgeCSS",
+      "key": "purgeCSS",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-publicPath": {
+      "id": "virtual: config-publicPath",
+      "key": "publicPath",
+      "config": {
+        "default": "/"
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-proxy": {
+      "id": "virtual: config-proxy",
+      "key": "proxy",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-postcssLoader": {
+      "id": "virtual: config-postcssLoader",
+      "key": "postcssLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-outputPath": {
+      "id": "virtual: config-outputPath",
+      "key": "outputPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-normalCSSLoaderModules": {
+      "id": "virtual: config-normalCSSLoaderModules",
+      "key": "normalCSSLoaderModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mfsu": {
+      "id": "virtual: config-mfsu",
+      "key": "mfsu",
+      "config": {
+        "default": {
+          "strategy": "eager"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-mdx": {
+      "id": "virtual: config-mdx",
+      "key": "mdx",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-manifest": {
+      "id": "virtual: config-manifest",
+      "key": "manifest",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-lessLoader": {
+      "id": "virtual: config-lessLoader",
+      "key": "lessLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-jsMinifierOptions": {
+      "id": "virtual: config-jsMinifierOptions",
+      "key": "jsMinifierOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-jsMinifier": {
+      "id": "virtual: config-jsMinifier",
+      "key": "jsMinifier",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-inlineLimit": {
+      "id": "virtual: config-inlineLimit",
+      "key": "inlineLimit",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-ignoreMomentLocale": {
+      "id": "virtual: config-ignoreMomentLocale",
+      "key": "ignoreMomentLocale",
+      "config": {
+        "default": true
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-https": {
+      "id": "virtual: config-https",
+      "key": "https",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-hash": {
+      "id": "virtual: config-hash",
+      "key": "hash",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-forkTSChecker": {
+      "id": "virtual: config-forkTSChecker",
+      "key": "forkTSChecker",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-fastRefresh": {
+      "id": "virtual: config-fastRefresh",
+      "key": "fastRefresh",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraPostCSSPlugins": {
+      "id": "virtual: config-extraPostCSSPlugins",
+      "key": "extraPostCSSPlugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelPresets": {
+      "id": "virtual: config-extraBabelPresets",
+      "key": "extraBabelPresets",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelPlugins": {
+      "id": "virtual: config-extraBabelPlugins",
+      "key": "extraBabelPlugins",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-extraBabelIncludes": {
+      "id": "virtual: config-extraBabelIncludes",
+      "key": "extraBabelIncludes",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-externals": {
+      "id": "virtual: config-externals",
+      "key": "externals",
+      "config": {
+        "default": {}
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-esm": {
+      "id": "virtual: config-esm",
+      "key": "esm",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-devtool": {
+      "id": "virtual: config-devtool",
+      "key": "devtool",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-depTranspiler": {
+      "id": "virtual: config-depTranspiler",
+      "key": "depTranspiler",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-define": {
+      "id": "virtual: config-define",
+      "key": "define",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-deadCode": {
+      "id": "virtual: config-deadCode",
+      "key": "deadCode",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssPublicPath": {
+      "id": "virtual: config-cssPublicPath",
+      "key": "cssPublicPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssMinifierOptions": {
+      "id": "virtual: config-cssMinifierOptions",
+      "key": "cssMinifierOptions",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssMinifier": {
+      "id": "virtual: config-cssMinifier",
+      "key": "cssMinifier",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssLoaderModules": {
+      "id": "virtual: config-cssLoaderModules",
+      "key": "cssLoaderModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cssLoader": {
+      "id": "virtual: config-cssLoader",
+      "key": "cssLoader",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-copy": {
+      "id": "virtual: config-copy",
+      "key": "copy",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-checkDepCssModules": {
+      "id": "virtual: config-checkDepCssModules",
+      "key": "checkDepCssModules",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-chainWebpack": {
+      "id": "virtual: config-chainWebpack",
+      "key": "chainWebpack",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-cacheDirectoryPath": {
+      "id": "virtual: config-cacheDirectoryPath",
+      "key": "cacheDirectoryPath",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-babelLoaderCustomize": {
+      "id": "virtual: config-babelLoaderCustomize",
+      "key": "babelLoaderCustomize",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-autoprefixer": {
+      "id": "virtual: config-autoprefixer",
+      "key": "autoprefixer",
+      "config": {},
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-autoCSSModules": {
+      "id": "virtual: config-autoCSSModules",
+      "key": "autoCSSModules",
+      "config": {
+        "default": true
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "virtual: config-alias": {
+      "id": "virtual: config-alias",
+      "key": "alias",
+      "config": {
+        "default": {
+          "umi": "@@/exports",
+          "react": "/Users/a1234/www/fix-iframe-history/node_modules/react",
+          "react-dom": "/Users/a1234/www/fix-iframe-history/node_modules/react-dom",
+          "react-router": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/react-router@6.3.0_react@18.3.1/node_modules/react-router",
+          "react-router-dom": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/react-router-dom@6.3.0_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-router-dom"
+        }
+      },
+      "type": "plugin",
+      "enableBy": "register",
+      "time": {
+        "hooks": {},
+        "register": 0
+      }
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin",
+      "key": "crossorigin"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand",
+      "key": "depsOnDemand"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/devTool/devTool": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/devTool/devTool.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/devTool/devTool",
+      "key": "devTool"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 60
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker",
+      "key": "esbuildHelperChecker"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/esmi/esmi": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 28
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/esmi/esmi.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/esmi/esmi",
+      "key": "esmi"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 15
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic",
+      "key": "exportStatic"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/favicons/favicons": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            0
+          ]
+        },
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/favicons/favicons.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/favicons/favicons",
+      "key": "favicons"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/helmet/helmet": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/helmet/helmet.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/helmet/helmet",
+      "key": "helmet"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/icons/icons": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/icons/icons.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/icons/icons",
+      "key": "icons"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mock/mock": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "onStart": [
+            1
+          ]
+        },
+        "register": 25
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mock/mock.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mock/mock",
+      "key": "mock"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mpa/mpa": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mpa/mpa.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mpa/mpa",
+      "key": "mpa"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/okam/okam": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/okam/okam.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/okam/okam",
+      "key": "okam"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/overrides/overrides": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/overrides/overrides.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/overrides/overrides",
+      "key": "overrides"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency",
+      "key": "phantomDependency"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill",
+      "key": "polyfill"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill",
+      "key": "publicPathPolyfill"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/prepare/prepare": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/prepare/prepare.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/prepare/prepare",
+      "key": "prepare"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch",
+      "key": "routePrefetch"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise",
+      "key": "stagewise"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/terminal/terminal": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/terminal/terminal.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/terminal/terminal",
+      "key": "terminal"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles",
+      "key": "tmpFiles"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader",
+      "key": "clientLoader"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps",
+      "key": "routeProps"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/ssr/ssr": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/ssr/ssr.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/ssr/ssr",
+      "key": "ssr"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes",
+      "key": "configTypes"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/transform/transform": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/transform/transform.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/transform/transform",
+      "key": "transform"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport",
+      "key": "lowImport"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/vite/vite": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/vite/vite.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/vite/vite",
+      "key": "vite"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute",
+      "key": "apiRoute"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/monorepo/redirect": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 16
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/monorepo/redirect.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/monorepo/redirect",
+      "key": "monorepoRedirect"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/test/test": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/test/test.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/test/test",
+      "key": "test"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent",
+      "key": "clickToComponent"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/legacy/legacy": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/legacy/legacy.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/legacy/legacy",
+      "key": "legacy"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose",
+      "key": "classPropertiesLoose"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/webpack/webpack": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/webpack/webpack.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/webpack/webpack",
+      "key": "preset-umi:webpack"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/swc/swc": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "addOnDemandDeps": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/swc/swc.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/swc/swc",
+      "key": "swc"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/ui/ui": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/ui/ui.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/ui/ui",
+      "key": "ui"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mako/mako": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mako/mako.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/mako/mako",
+      "key": "mako"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack",
+      "key": "utoopack"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian",
+      "key": "hmrGuardian"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 19
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad",
+      "key": "routePreloadOnLoad"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/forget/forget": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/forget/forget.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/forget/forget",
+      "key": "forget"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/bundler/bundler": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/bundler/bundler.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/features/bundler/bundler",
+      "key": "preset-umi:bundler"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/build": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/build.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/build",
+      "key": "build"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/config/config": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 24
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/config/config.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/config/config",
+      "key": "config"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/dev/dev": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            12
+          ]
+        },
+        "register": 24
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/dev/dev.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/dev/dev",
+      "key": "dev"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/help": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/help.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/help",
+      "key": "help"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/lint": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/lint.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/lint",
+      "key": "lint"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/setup": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/setup.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/setup",
+      "key": "setup"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/deadcode": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/deadcode.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/deadcode",
+      "key": "deadcode"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/version": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/version.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/version",
+      "key": "version"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/page": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/page.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/page",
+      "key": "generator:page"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/prettier": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/prettier.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/prettier",
+      "key": "generator:prettier"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig",
+      "key": "generator:tsconfig"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/jest": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/jest.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/jest",
+      "key": "generator:jest"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss",
+      "key": "generator:tailwindcss"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/dva": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/dva.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/dva",
+      "key": "generator:dva"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/component": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/component.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/component",
+      "key": "generator:component"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/mock": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/mock.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/mock",
+      "key": "generator:mock"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/cypress": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/cypress.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/cypress",
+      "key": "generator:cypress"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/api": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/api.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/api",
+      "key": "generator:api"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/precommit": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/precommit.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/generators/precommit",
+      "key": "generator:precommit"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/plugin": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/plugin.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/plugin",
+      "key": "command:plugin"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/verify-commit": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/verify-commit.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/verify-commit",
+      "key": "verifyCommit"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/preview": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 17
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/preview.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/preview",
+      "key": "preview"
+    },
+    "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+preset-umi@4.5.3_@types+node@24.9.1_@types+react@18.3.26_@types+webpack@5.28.5_@_74c2d09b8a25cd5f467168e0d230f329/node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu",
+      "key": "mfsu-cli"
+    },
+    "@umijs/plugin-run": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugin-run@4.5.3/node_modules/@umijs/plugin-run/dist/index.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "@umijs/plugin-run",
+      "key": "run"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/access": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/access.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/access",
+      "key": "access"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/analytics": {
+      "config": {
+        "onChange": "reload"
+      },
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/analytics.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/analytics",
+      "key": "analytics"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/antd": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 9
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/antd.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/antd",
+      "key": "antd"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/dva": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 4
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/dva.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/dva",
+      "key": "dva"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/initial-state": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/initial-state.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/initial-state",
+      "key": "initialState"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/layout": {
+      "config": {
+        "onChange": "regenerateTmpFiles"
+      },
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/layout.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/layout",
+      "key": "layout"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/locale": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/locale.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/locale",
+      "key": "locale"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/mf": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 3
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/mf.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/mf",
+      "key": "mf"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/model": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 2
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/model.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/model",
+      "key": "model"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/moment2dayjs": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/moment2dayjs.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/moment2dayjs",
+      "key": "moment2dayjs"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun",
+      "key": "qiankun"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun/master": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun/master.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun/master",
+      "key": "qiankun-master"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun/slave": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun/slave.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/qiankun/slave",
+      "key": "qiankun-slave"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/react-query": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/react-query.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/react-query",
+      "key": "reactQuery"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/request": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/request.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/request",
+      "key": "request"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/styled-components": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/styled-components.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/styled-components",
+      "key": "styledComponents"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/tailwindcss": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 1
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/tailwindcss.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/tailwindcss",
+      "key": "tailwindcss"
+    },
+    "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/valtio": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "config",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/valtio.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+plugins@4.5.3_@babel+core@7.28.4_@types+react-dom@18.3.7_@types+react@18.3.26__@_7f39e98941fd9ac07bc4f644d5086a93/node_modules/@umijs/plugins/dist/valtio",
+      "key": "valtio"
+    },
+    "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxAlias": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyConfig": [
+            0
+          ]
+        },
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxAlias.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxAlias",
+      "key": "maxAlias"
+    },
+    "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxAppData": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "modifyAppData": [
+            0
+          ]
+        },
+        "register": 1
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxAppData.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxAppData",
+      "key": "maxAppData"
+    },
+    "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxChecker": {
+      "config": {},
+      "time": {
+        "hooks": {
+          "onCheckPkgJSON": [
+            0
+          ]
+        },
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxChecker.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+max@4.5.3_@babel+core@7.28.4_@types+node@24.9.1_@types+react-dom@18.3.7_@types+r_6941185bad48f1a0a9c36f358a9ee5a2/node_modules/@umijs/max/dist/plugins/maxChecker",
+      "key": "maxChecker"
+    },
+    "./node_modules/.pnpm/@umijs+core@4.5.3/node_modules/@umijs/core/dist/service/generatePlugin": {
+      "config": {},
+      "time": {
+        "hooks": {},
+        "register": 0
+      },
+      "enableBy": "register",
+      "type": "plugin",
+      "path": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/@umijs+core@4.5.3/node_modules/@umijs/core/dist/service/generatePlugin.js",
+      "cwd": "/Users/a1234/www/fix-iframe-history",
+      "id": "./node_modules/.pnpm/@umijs+core@4.5.3/node_modules/@umijs/core/dist/service/generatePlugin",
+      "key": "generatePlugin"
+    }
+  },
+  "presets": [],
+  "name": "dev",
+  "args": {
+    "_": []
+  },
+  "userConfig": {
+    "routes": [
+      {
+        "path": "/",
+        "component": "@/pages/index",
+        "name": "首页"
+      },
+      {
+        "path": "/demo",
+        "component": "@/pages/demo",
+        "name": "Iframe演示"
+      },
+      {
+        "path": "/same-domain-test",
+        "component": "@/pages/same-domain-test",
+        "name": "同域测试"
+      },
+      {
+        "path": "/test-page-1",
+        "component": "@/pages/test-page-1",
+        "name": "测试页面1"
+      },
+      {
+        "path": "/test-page-2",
+        "component": "@/pages/test-page-2",
+        "name": "测试页面2"
+      },
+      {
+        "path": "/test-page-3",
+        "component": "@/pages/test-page-3",
+        "name": "测试页面3"
+      },
+      {
+        "path": "/test-page-4",
+        "component": "@/pages/test-page-4",
+        "name": "测试页面4"
+      }
+    ],
+    "npmClient": "pnpm",
+    "define": {
+      "__DEV__": true
+    },
+    "fastRefresh": true
+  },
+  "mainConfigFile": "/Users/a1234/www/fix-iframe-history/.umirc.ts",
+  "config": {
+    "routeLoader": {
+      "moduleType": "esm"
+    },
+    "mountElementId": "root",
+    "history": {
+      "type": "browser"
+    },
+    "base": "/",
+    "svgr": {},
+    "publicPath": "/",
+    "mfsu": {
+      "strategy": "eager"
+    },
+    "ignoreMomentLocale": true,
+    "externals": {},
+    "autoCSSModules": true,
+    "alias": {
+      "umi": "@@/exports",
+      "react": "/Users/a1234/www/fix-iframe-history/node_modules/react",
+      "react-dom": "/Users/a1234/www/fix-iframe-history/node_modules/react-dom",
+      "react-router": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/react-router@6.3.0_react@18.3.1/node_modules/react-router",
+      "react-router-dom": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/react-router-dom@6.3.0_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/react-router-dom",
+      "@": "/Users/a1234/www/fix-iframe-history/src",
+      "@@": "/Users/a1234/www/fix-iframe-history/src/.umi",
+      "regenerator-runtime": "/Users/a1234/www/fix-iframe-history/node_modules/.pnpm/regenerator-runtime@0.13.11/node_modules/regenerator-runtime",
+      "@umijs/max": "@@/exports"
+    },
+    "routes": [
+      {
+        "path": "/",
+        "component": "@/pages/index",
+        "name": "首页"
+      },
+      {
+        "path": "/demo",
+        "component": "@/pages/demo",
+        "name": "Iframe演示"
+      },
+      {
+        "path": "/same-domain-test",
+        "component": "@/pages/same-domain-test",
+        "name": "同域测试"
+      },
+      {
+        "path": "/test-page-1",
+        "component": "@/pages/test-page-1",
+        "name": "测试页面1"
+      },
+      {
+        "path": "/test-page-2",
+        "component": "@/pages/test-page-2",
+        "name": "测试页面2"
+      },
+      {
+        "path": "/test-page-3",
+        "component": "@/pages/test-page-3",
+        "name": "测试页面3"
+      },
+      {
+        "path": "/test-page-4",
+        "component": "@/pages/test-page-4",
+        "name": "测试页面4"
+      }
+    ],
+    "npmClient": "pnpm",
+    "define": {
+      "__DEV__": true
+    },
+    "fastRefresh": true,
+    "targets": {
+      "chrome": 80
+    }
+  },
+  "routes": {
+    "1": {
+      "path": "/",
+      "name": "首页",
+      "file": "@/pages/index.tsx",
+      "id": "1",
+      "absPath": "/",
+      "__content": "import React from 'react';\nimport { Layout, Typography, Card, Space, Button, Alert } from 'antd';\nimport { GlobalOutlined, LinkOutlined, ArrowRightOutlined } from '@ant-design/icons';\nimport { useNavigate } from 'umi';\nimport { useHistoryManager } from '@/hooks/useHistoryManager';\nimport { IframeContainer, HistoryNavigation } from '@/components';\n\nconst { Header, Content, Sider } = Layout;\nconst { Title, Paragraph } = Typography;\n\nexport default function HomePage() {\n  const navigate = useNavigate();\n  const { mainStack, canGoBack, canGoForward, goBack, goForward, recordCurrentPage } = useHistoryManager({\n    autoInitialize: true,\n  });\n\n  React.useEffect(() => {\n    recordCurrentPage('首页 - Iframe历史管理系统', 'main');\n  }, [recordCurrentPage]);\n\n  const handleNavigationDemo = () => {\n    navigate('/demo');\n    recordCurrentPage('Iframe演示页面', 'main');\n  };\n\n  return (\n    <Layout style={{ minHeight: '100vh' }}>\n      <Header style={{ background: '#fff', padding: '0 24px', borderBottom: '1px solid #f0f0f0' }}>\n        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '100%' }}>\n          <Title level={3} style={{ margin: 0 }}>\n            <LinkOutlined /> Iframe历史管理系统\n          </Title>\n          <Space>\n            <Button\n              icon={<ArrowRightOutlined />}\n              onClick={handleNavigationDemo}\n              type=\"primary\"\n            >\n              查看演示\n            </Button>\n          </Space>\n        </div>\n      </Header>\n\n      <Layout>\n        <Sider width={300} style={{ background: '#fff', padding: '16px', borderRight: '1px solid #f0f0f0' }}>\n          <HistoryNavigation\n            maxItems={15}\n            onItemClick={(item) => {\n              // 这里可以实现跳转到指定历史记录\n              console.log('Navigate to:', item);\n            }}\n            onClear={() => {\n              // 清空历史记录的逻辑\n              console.log('Clear history');\n            }}\n          />\n        </Sider>\n\n        <Content style={{ padding: '24px', background: '#f5f5f5' }}>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            {/* 导航控制 */}\n            <Card title=\"导航控制\">\n              <Space>\n                <Button\n                  icon={<ArrowRightOutlined />}\n                  disabled={!canGoBack}\n                  onClick={goBack}\n                >\n                  后退\n                </Button>\n                <Button\n                  icon={<ArrowRightOutlined />}\n                  disabled={!canGoForward}\n                  onClick={goForward}\n                >\n                  前进\n                </Button>\n                <Button onClick={handleNavigationDemo}>\n                  前往演示页面\n                </Button>\n              </Space>\n              <div style={{ marginTop: 16 }}>\n                <Typography.Text type=\"secondary\">\n                  主页面历史记录: {mainStack?.items.length || 0} 项\n                  {mainStack && ` (当前位置: ${mainStack.currentIndex + 1}/${mainStack.items.length})`}\n                </Typography.Text>\n              </div>\n            </Card>\n\n            {/* 项目介绍 */}\n            <Card title=\"项目介绍\">\n              <Paragraph>\n                这是一个专门解决 <strong>React + Ant Design + UmiJS</strong> 项目中\n                <strong>iframe 历史记录管理问题</strong>的完整解决方案。\n              </Paragraph>\n\n              <Title level={4}>主要解决的问题</Title>\n              <ul>\n                <li>iframe 内页面跳转后，主页面返回按钮需要点击多次才能生效</li>\n                <li>主页面和 iframe 历史记录混合导致导航混乱</li>\n                <li>缺乏统一的历史记录管理机制</li>\n                <li>iframe 内部导航状态难以追踪</li>\n              </ul>\n\n              <Title level={4}>核心功能</Title>\n              <ul>\n                <li><GlobalOutlined /> <strong>统一历史管理</strong>: 管理主页面和所有 iframe 的历史记录</li>\n                <li><LinkOutlined /> <strong>智能导航</strong>: 智能判断后退/前进应该在主页面还是 iframe 中执行</li>\n                <li><GlobalOutlined /> <strong>跨框架通信</strong>: 安全的主页面与 iframe 之间通信机制</li>\n                <li><LinkOutlined /> <strong>历史可视化</strong>: 直观显示历史记录和导航状态</li>\n              </ul>\n\n              <Title level={4}>技术特性</Title>\n              <ul>\n                <li>TypeScript 全面支持，类型安全</li>\n                <li>单例模式设计，全局状态管理</li>\n                <li>PostMessage 跨域通信</li>\n                <li>History API 拦截和增强</li>\n                <li>React Hooks 集成</li>\n              </ul>\n            </Card>\n\n            {/* 使用说明 */}\n            <Card title=\"快速开始\">\n              <Title level={4}>1. 基本使用</Title>\n              <pre style={{ background: '#f5f5f5', padding: '16px', borderRadius: '6px' }}>\n{`import { IframeContainer } from '@/components';\n\n<IframeContainer\n  id=\"demo-iframe\"\n  url=\"https://example.com\"\n  title=\"演示页面\"\n  showNavigation={true}\n  showBreadcrumb={true}\n  onUrlChange={(url) => console.log('URL changed:', url)}\n  onNavigationChange={(stack) => console.log('History changed:', stack)}\n/>`}\n              </pre>\n\n              <Title level={4}>2. 历史管理 Hook</Title>\n              <pre style={{ background: '#f5f5f5', padding: '16px', borderRadius: '6px' }}>\n{`import { useHistoryManager } from '@/hooks/useHistoryManager';\n\nconst { goBack, goForward, mainStack } = useHistoryManager({\n  maxHistoryItems: 50,\n  enableIframeTracking: true,\n});`}\n              </pre>\n\n              <Title level={4}>3. 历史记录组件</Title>\n              <pre style={{ background: '#f5f5f5', padding: '16px', borderRadius: '6px' }}>\n{`import { HistoryNavigation } from '@/components';\n\n<HistoryNavigation\n  maxItems={20}\n  showType={true}\n  showTime={true}\n  onItemClick={(item) => navigate(item.url)}\n/>`}\n              </pre>\n            </Card>\n\n            {/* 解决方案说明 */}\n            <Alert\n              message=\"解决方案核心\"\n              description={\n                <div>\n                  <p><strong>问题根因:</strong> iframe 内的页面跳转会在浏览器历史记录中创建条目，与主页面历史记录混合，导致 history.go(-1) 需要多次点击。</p>\n                  <p><strong>解决方案:</strong> 通过拦截 History API、统一管理历史栈、智能导航判断，实现一次点击即可正确返回。</p>\n                  <p><strong>实现原理:</strong> 主页面维护统一的历史管理器，监控所有导航事件，根据当前状态智能选择在主页面还是 iframe 中执行后退/前进操作。</p>\n                </div>\n              }\n              type=\"info\"\n              showIcon\n              style={{ marginTop: '24px' }}\n            />\n          </Space>\n        </Content>\n      </Layout>\n    </Layout>\n  );\n}",
+      "__isJSFile": true,
+      "__absFile": "/Users/a1234/www/fix-iframe-history/src/pages/index.tsx"
+    },
+    "2": {
+      "path": "/demo",
+      "name": "Iframe演示",
+      "file": "@/pages/demo.tsx",
+      "id": "2",
+      "absPath": "/demo",
+      "__content": "import React, { useState } from 'react';\nimport { Layout, Typography, Card, Space, Button, Row, Col, Input, Select, message } from 'antd';\nimport { ArrowLeftOutlined, HomeOutlined, LinkOutlined, ReloadOutlined } from '@ant-design/icons';\nimport { useNavigate } from 'umi';\nimport { useHistoryManager } from '@/hooks/useHistoryManager';\nimport { IframeContainer, HistoryNavigation } from '@/components';\n\nconst { Header, Content, Sider } = Layout;\nconst { Title, Paragraph, Text } = Typography;\nconst { Option } = Select;\n\n// 示例URL列表\nconst DEMO_URLS = [\n  { title: '百度搜索', url: 'https://www.baidu.com' },\n  { title: 'GitHub', url: 'https://github.com' },\n  { title: 'MDN文档', url: 'https://developer.mozilla.org' },\n  { title: 'React官网', url: 'https://react.dev' },\n  { title: 'Ant Design', url: 'https://ant.design' },\n];\n\nexport default function DemoPage() {\n  const navigate = useNavigate();\n  const { mainStack, canGoBack, canGoForward, goBack, goForward, recordCurrentPage } = useHistoryManager({\n    autoInitialize: true,\n  });\n\n  const [currentUrl, setCurrentUrl] = useState('https://www.baidu.com');\n  const [customUrl, setCustomUrl] = useState('');\n  const [iframeKey, setIframeKey] = useState(0); // 用于强制重新渲染iframe\n\n  React.useEffect(() => {\n    recordCurrentPage('Iframe演示页面', 'main');\n  }, [recordCurrentPage]);\n\n  const handleUrlChange = (newUrl: string) => {\n    setCurrentUrl(newUrl);\n    recordCurrentPage(`加载页面: ${newUrl}`, 'main');\n  };\n\n  const handleCustomUrlLoad = () => {\n    if (!customUrl.trim()) {\n      message.warning('请输入有效的URL');\n      return;\n    }\n\n    // 验证URL格式\n    try {\n      const url = new URL(customUrl.trim());\n      if (!['http:', 'https:'].includes(url.protocol)) {\n        throw new Error('只支持HTTP和HTTPS协议');\n      }\n      setCurrentUrl(url.toString());\n      setCustomUrl('');\n      recordCurrentPage(`加载自定义页面: ${url.toString()}`, 'main');\n      message.success('页面加载成功');\n    } catch (error) {\n      message.error('URL格式不正确，请输入完整的URL (如: https://example.com)');\n    }\n  };\n\n  const handleReloadIframe = () => {\n    setIframeKey(prev => prev + 1);\n    recordCurrentPage('刷新Iframe页面', 'main');\n  };\n\n  const handleHistoryItemClick = (item: any) => {\n    if (item.type === 'main' && item.url) {\n      // 如果是主页面记录，尝试导航到对应的URL\n      if (item.url.includes(window.location.origin)) {\n        // 是本站页面，使用navigate\n        const path = new URL(item.url).pathname;\n        navigate(path);\n      } else {\n        // 是外部页面，加载到iframe中\n        setCurrentUrl(item.url);\n      }\n      recordCurrentPage(`跳转到历史记录: ${item.title}`, 'main');\n    }\n  };\n\n  return (\n    <Layout style={{ minHeight: '100vh' }}>\n      <Header style={{ background: '#fff', padding: '0 24px', borderBottom: '1px solid #f0f0f0' }}>\n        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '100%' }}>\n          <Space>\n            <Button\n              icon={<ArrowLeftOutlined />}\n              onClick={() => {\n                navigate('/');\n                recordCurrentPage('返回首页', 'main');\n              }}\n            >\n              返回首页\n            </Button>\n            <Title level={3} style={{ margin: 0 }}>\n              <LinkOutlined /> Iframe历史演示\n            </Title>\n          </Space>\n          <Space>\n            <Button\n              icon={<ArrowLeftOutlined />}\n              disabled={!canGoBack}\n              onClick={goBack}\n            >\n              后退\n            </Button>\n            <Button\n              icon={<ArrowLeftOutlined />}\n              disabled={!canGoForward}\n              onClick={goForward}\n            >\n              前进\n            </Button>\n          </Space>\n        </div>\n      </Header>\n\n      <Layout>\n        <Sider width={320} style={{ background: '#fff', padding: '16px', borderRight: '1px solid #f0f0f0' }}>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            {/* 历史记录导航 */}\n            <HistoryNavigation\n              maxItems={20}\n              onItemClick={handleHistoryItemClick}\n              onClear={() => {\n                message.info('历史记录已清空');\n              }}\n            />\n\n            {/* URL控制面板 */}\n            <Card title=\"页面控制\" size=\"small\">\n              <Space direction=\"vertical\" style={{ width: '100%' }}>\n                <div>\n                  <Text strong>快速导航:</Text>\n                  <Select\n                    style={{ width: '100%', marginTop: 8 }}\n                    placeholder=\"选择要加载的页面\"\n                    value={currentUrl}\n                    onChange={handleUrlChange}\n                  >\n                    {DEMO_URLS.map(item => (\n                      <Option key={item.url} value={item.url}>\n                        {item.title}\n                      </Option>\n                    ))}\n                  </Select>\n                </div>\n\n                <div>\n                  <Text strong>自定义URL:</Text>\n                  <Input.Search\n                    style={{ marginTop: 8 }}\n                    placeholder=\"输入完整URL (如: https://example.com)\"\n                    value={customUrl}\n                    onChange={(e) => setCustomUrl(e.target.value)}\n                    onSearch={handleCustomUrlLoad}\n                    enterButton=\"加载\"\n                  />\n                </div>\n\n                <Button\n                  icon={<ReloadOutlined />}\n                  onClick={handleReloadIframe}\n                  block\n                >\n                  刷新当前页面\n                </Button>\n              </Space>\n            </Card>\n\n            {/* 统计信息 */}\n            <Card title=\"统计信息\" size=\"small\">\n              <Space direction=\"vertical\" style={{ width: '100%' }}>\n                <div>\n                  <Text>主页面历史: {mainStack?.items.length || 0} 项</Text>\n                </div>\n                <div>\n                  <Text>当前位置: {mainStack ? mainStack.currentIndex + 1 : 0} / {mainStack?.items.length || 0}</Text>\n                </div>\n                <div>\n                  <Text type={canGoBack ? 'success' : 'secondary'}>\n                    可后退: {canGoBack ? '是' : '否'}\n                  </Text>\n                </div>\n                <div>\n                  <Text type={canGoForward ? 'success' : 'secondary'}>\n                    可前进: {canGoForward ? '是' : '否'}\n                  </Text>\n                </div>\n              </Space>\n            </Card>\n          </Space>\n        </Sider>\n\n        <Content style={{ padding: '24px', background: '#f5f5f5' }}>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            {/* 说明卡片 */}\n            <Card title=\"演示说明\">\n              <Paragraph>\n                这个页面演示了 iframe 历史管理系统的核心功能。请在 iframe 中浏览不同页面，\n                然后尝试使用<strong>返回按钮</strong>来体验统一的历史管理效果。\n              </Paragraph>\n\n              <Title level={4}>演示步骤:</Title>\n              <ol>\n                <li>在 iframe 中点击链接导航到不同页面</li>\n                <li>观察左侧历史记录的实时更新</li>\n                <li>使用顶部的<strong>后退/前进</strong>按钮进行导航</li>\n                <li>体验<strong>一次点击</strong>即可正确返回的效果</li>\n                <li>尝试在不同历史记录项之间跳转</li>\n              </ol>\n\n              <Title level={4}>解决的问题:</Title>\n              <ul>\n                <li>✅ iframe 内导航后，主页面返回按钮需要多次点击的问题</li>\n                <li>✅ 主页面和 iframe 历史记录混合导致的混乱</li>\n                <li>✅ 缺乏统一的历史状态管理</li>\n                <li>✅ 跨域情况下的通信问题</li>\n              </ul>\n            </Card>\n\n            {/* Iframe 容器 */}\n            <Card title={`当前页面: ${currentUrl}`}>\n              <IframeContainer\n                key={iframeKey} // 强制重新渲染\n                id=\"demo-iframe\"\n                url={currentUrl}\n                title=\"演示页面\"\n                height=\"600px\"\n                showNavigation={true}\n                showBreadcrumb={true}\n                showReload={true}\n                onUrlChange={handleUrlChange}\n                onNavigationChange={(stack) => {\n                  console.log('Iframe navigation changed:', stack);\n                }}\n              />\n            </Card>\n\n            {/* 技术说明 */}\n            <Card title=\"技术实现说明\">\n              <Row gutter={16}>\n                <Col span={8}>\n                  <Card size=\"small\" title=\"History API 拦截\">\n                    <Paragraph>\n                      拦截原生 pushState/replaceState，统一管理所有历史记录变更。\n                    </Paragraph>\n                  </Card>\n                </Col>\n                <Col span={8}>\n                  <Card size=\"small\" title=\"跨框架通信\">\n                    <Paragraph>\n                      使用 postMessage API 实现主页面与 iframe 之间的安全通信。\n                    </Paragraph>\n                  </Card>\n                </Col>\n                <Col span={8}>\n                  <Card size=\"small\" title=\"智能导航\">\n                    <Paragraph>\n                      根据当前状态智能判断后退/前进应该在主页面还是 iframe 中执行。\n                    </Paragraph>\n                  </Card>\n                </Col>\n              </Row>\n            </Card>\n          </Space>\n        </Content>\n      </Layout>\n    </Layout>\n  );\n}",
+      "__isJSFile": true,
+      "__absFile": "/Users/a1234/www/fix-iframe-history/src/pages/demo.tsx"
+    },
+    "3": {
+      "path": "/same-domain-test",
+      "name": "同域测试",
+      "file": "@/pages/same-domain-test.tsx",
+      "id": "3",
+      "absPath": "/same-domain-test",
+      "__content": "import React, { useState } from 'react';\nimport { Layout, Typography, Card, Space, Button, Row, Col, Input, Select, message, Alert, Divider } from 'antd';\nimport { ArrowLeftOutlined, HomeOutlined, LinkOutlined, ReloadOutlined, PlayCircleOutlined, BugOutlined } from '@ant-design/icons';\nimport { useNavigate } from 'umi';\nimport { useHistoryManager } from '@/hooks/useHistoryManager';\nimport { IframeContainer, HistoryNavigation } from '@/components';\n\nconst { Header, Content, Sider } = Layout;\nconst { Title, Paragraph, Text } = Typography;\nconst { Option } = Select;\n\n// 测试页面配置\nconst TEST_PAGES = [\n  { \n    id: 1, \n    title: '测试页面1 - 首页', \n    url: '/test-page-1',\n    description: '首页，包含基本导航和说明',\n    color: '#1890ff'\n  },\n  { \n    id: 2, \n    title: '测试页面2 - 产品列表', \n    url: '/test-page-2',\n    description: '产品列表页面，展示产品信息',\n    color: '#52c41a'\n  },\n  { \n    id: 3, \n    title: '测试页面3 - 产品详情', \n    url: '/test-page-3',\n    description: '产品详情页面，包含详细信息',\n    color: '#fa8c16'\n  },\n  { \n    id: 4, \n    title: '测试页面4 - 关于我们', \n    url: '/test-page-4',\n    description: '关于我们页面，展示公司信息',\n    color: '#722ed1'\n  },\n];\n\nexport default function SameDomainTestPage() {\n  const navigate = useNavigate();\n  const { mainStack, canGoBack, canGoForward, goBack, goForward, recordCurrentPage } = useHistoryManager({\n    autoInitialize: true,\n  });\n\n  const [currentUrl, setCurrentUrl] = useState('/test-page-1');\n  const [iframeKey, setIframeKey] = useState(0); // 用于强制重新渲染iframe\n  const [testStep, setTestStep] = useState(0); // 测试步骤计数器\n\n  React.useEffect(() => {\n    recordCurrentPage('同域iframe测试页面', 'main');\n  }, [recordCurrentPage]);\n\n  const handlePageChange = (newUrl: string) => {\n    setCurrentUrl(newUrl);\n    setTestStep(prev => prev + 1);\n    recordCurrentPage(`跳转到: ${newUrl}`, 'main');\n    message.success(`已跳转到 ${newUrl}`);\n  };\n\n  const handleReloadIframe = () => {\n    setIframeKey(prev => prev + 1);\n    recordCurrentPage('刷新Iframe页面', 'main');\n    message.info('iframe已刷新');\n  };\n\n  const handleHistoryItemClick = (item: any) => {\n    if (item.type === 'main' && item.url) {\n      if (item.url.includes(window.location.origin)) {\n        const path = new URL(item.url).pathname;\n        navigate(path);\n      } else {\n        setCurrentUrl(item.url);\n      }\n      recordCurrentPage(`跳转到历史记录: ${item.title}`, 'main');\n    }\n  };\n\n  const resetTest = () => {\n    setCurrentUrl('/test-page-1');\n    setTestStep(0);\n    setIframeKey(prev => prev + 1);\n    recordCurrentPage('重置测试', 'main');\n    message.info('测试已重置');\n  };\n\n  return (\n    <Layout style={{ minHeight: '100vh' }}>\n      <Header style={{ background: '#fff', padding: '0 24px', borderBottom: '1px solid #f0f0f0' }}>\n        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '100%' }}>\n          <Space>\n            <Button\n              icon={<ArrowLeftOutlined />}\n              onClick={() => {\n                navigate('/');\n                recordCurrentPage('返回首页', 'main');\n              }}\n            >\n              返回首页\n            </Button>\n            <Title level={3} style={{ margin: 0 }}>\n              <BugOutlined /> 同域iframe测试\n            </Title>\n          </Space>\n          <Space>\n            <Button\n              icon={<ArrowLeftOutlined />}\n              disabled={!canGoBack}\n              onClick={goBack}\n            >\n              后退\n            </Button>\n            <Button\n              icon={<ArrowLeftOutlined />}\n              disabled={!canGoForward}\n              onClick={goForward}\n            >\n              前进\n            </Button>\n            <Button\n              icon={<ReloadOutlined />}\n              onClick={resetTest}\n            >\n              重置测试\n            </Button>\n          </Space>\n        </div>\n      </Header>\n\n      <Layout>\n        <Sider width={350} style={{ background: '#fff', padding: '16px', borderRight: '1px solid #f0f0f0' }}>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            {/* 测试说明 */}\n            <Alert\n              message=\"同域测试场景\"\n              description=\"测试同域名下不同页面的iframe历史管理功能\"\n              type=\"info\"\n              showIcon\n            />\n\n            {/* 历史记录导航 */}\n            <HistoryNavigation\n              maxItems={15}\n              onItemClick={handleHistoryItemClick}\n              onClear={() => {\n                message.info('历史记录已清空');\n              }}\n            />\n\n            {/* 页面控制面板 */}\n            <Card title=\"页面控制\" size=\"small\">\n              <Space direction=\"vertical\" style={{ width: '100%' }}>\n                <div>\n                  <Text strong>快速跳转:</Text>\n                  <Select\n                    style={{ width: '100%', marginTop: 8 }}\n                    placeholder=\"选择要跳转的页面\"\n                    value={currentUrl}\n                    onChange={handlePageChange}\n                  >\n                    {TEST_PAGES.map(page => (\n                      <Option key={page.url} value={page.url}>\n                        {page.title}\n                      </Option>\n                    ))}\n                  </Select>\n                </div>\n\n                <div>\n                  <Text strong>页面按钮:</Text>\n                  <div style={{ marginTop: 8 }}>\n                    <Row gutter={[8, 8]}>\n                      {TEST_PAGES.map(page => (\n                        <Col span={12} key={page.id}>\n                          <Button\n                            size=\"small\"\n                            style={{ \n                              width: '100%',\n                              backgroundColor: currentUrl === page.url ? page.color : undefined,\n                              color: currentUrl === page.url ? 'white' : undefined\n                            }}\n                            onClick={() => handlePageChange(page.url)}\n                          >\n                            {page.id}\n                          </Button>\n                        </Col>\n                      ))}\n                    </Row>\n                  </div>\n                </div>\n\n                <Button\n                  icon={<ReloadOutlined />}\n                  onClick={handleReloadIframe}\n                  block\n                >\n                  刷新iframe\n                </Button>\n              </Space>\n            </Card>\n\n            {/* 测试统计 */}\n            <Card title=\"测试统计\" size=\"small\">\n              <Space direction=\"vertical\" style={{ width: '100%' }}>\n                <div>\n                  <Text>测试步骤: {testStep} 次</Text>\n                </div>\n                <div>\n                  <Text>主页面历史: {mainStack?.items.length || 0} 项</Text>\n                </div>\n                <div>\n                  <Text>当前位置: {mainStack ? mainStack.currentIndex + 1 : 0} / {mainStack?.items.length || 0}</Text>\n                </div>\n                <div>\n                  <Text type={canGoBack ? 'success' : 'secondary'}>\n                    可后退: {canGoBack ? '是' : '否'}\n                  </Text>\n                </div>\n                <div>\n                  <Text type={canGoForward ? 'success' : 'secondary'}>\n                    可前进: {canGoForward ? '是' : '否'}\n                  </Text>\n                </div>\n              </Space>\n            </Card>\n\n            {/* 测试指南 */}\n            <Card title=\"测试指南\" size=\"small\">\n              <Space direction=\"vertical\" style={{ width: '100%' }}>\n                <Text strong>测试步骤:</Text>\n                <ol style={{ paddingLeft: '20px', margin: '8px 0' }}>\n                  <li>点击页面按钮或下拉框跳转</li>\n                  <li>观察历史记录更新</li>\n                  <li>使用后退/前进按钮测试</li>\n                  <li>验证一次点击正确返回</li>\n                </ol>\n                \n                <Divider style={{ margin: '12px 0' }} />\n                \n                <Text strong>验证要点:</Text>\n                <ul style={{ paddingLeft: '20px', margin: '8px 0' }}>\n                  <li>历史记录正确记录</li>\n                  <li>后退按钮一次生效</li>\n                  <li>前进按钮正常工作</li>\n                  <li>页面状态正确维护</li>\n                </ul>\n              </Space>\n            </Card>\n          </Space>\n        </Sider>\n\n        <Content style={{ padding: '24px', background: '#f5f5f5' }}>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            {/* 当前测试页面信息 */}\n            <Card title=\"当前测试页面\">\n              <Row gutter={16}>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"当前URL\">\n                    <Typography.Text code>{currentUrl}</Typography.Text>\n                  </Card>\n                </Col>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面信息\">\n                    {TEST_PAGES.find(page => page.url === currentUrl) && (\n                      <div>\n                        <Text strong>{TEST_PAGES.find(page => page.url === currentUrl)?.title}</Text>\n                        <br />\n                        <Text type=\"secondary\">{TEST_PAGES.find(page => page.url === currentUrl)?.description}</Text>\n                      </div>\n                    )}\n                  </Card>\n                </Col>\n              </Row>\n            </Card>\n\n            {/* Iframe 容器 */}\n            <Card title={`iframe测试 - ${TEST_PAGES.find(page => page.url === currentUrl)?.title || '未知页面'}`}>\n              <IframeContainer\n                key={iframeKey}\n                id=\"same-domain-test-iframe\"\n                url={currentUrl}\n                title=\"同域测试页面\"\n                height=\"700px\"\n                showNavigation={true}\n                showBreadcrumb={true}\n                showReload={true}\n                onUrlChange={handlePageChange}\n                onNavigationChange={(stack) => {\n                  console.log('Iframe navigation changed:', stack);\n                }}\n              />\n            </Card>\n\n            {/* 技术说明 */}\n            <Card title=\"技术实现说明\">\n              <Row gutter={16}>\n                <Col span={8}>\n                  <Card size=\"small\" title=\"同域优势\">\n                    <Paragraph>\n                      同域名下iframe可以完全访问父页面，实现更精确的历史管理。\n                    </Paragraph>\n                  </Card>\n                </Col>\n                <Col span={8}>\n                  <Card size=\"small\" title=\"多次跳转\">\n                    <Paragraph>\n                      测试页面间的多次跳转，验证历史栈的正确维护。\n                    </Paragraph>\n                  </Card>\n                </Col>\n                <Col span={8}>\n                  <Card size=\"small\" title=\"按钮控制\">\n                    <Paragraph>\n                      通过按钮控制iframe跳转，测试外部控制功能。\n                    </Paragraph>\n                  </Card>\n                </Col>\n              </Row>\n            </Card>\n          </Space>\n        </Content>\n      </Layout>\n    </Layout>\n  );\n}\n",
+      "__isJSFile": true,
+      "__absFile": "/Users/a1234/www/fix-iframe-history/src/pages/same-domain-test.tsx"
+    },
+    "4": {
+      "path": "/test-page-1",
+      "name": "测试页面1",
+      "file": "@/pages/test-page-1.tsx",
+      "id": "4",
+      "absPath": "/test-page-1",
+      "__content": "import React from 'react';\nimport { Layout, Typography, Card, Space, Button, Row, Col, Divider } from 'antd';\nimport { HomeOutlined, ShoppingOutlined, InfoCircleOutlined, UserOutlined } from '@ant-design/icons';\n\nconst { Header, Content } = Layout;\nconst { Title, Paragraph } = Typography;\n\nexport default function TestPage1() {\n  const currentUrl = window.location.href;\n  \n  const navigateToPage = (pageNumber: number) => {\n    window.location.href = `/test-page-${pageNumber}`;\n  };\n\n  return (\n    <Layout style={{ minHeight: '100vh', background: '#f0f2f5' }}>\n      <Header style={{ background: '#1890ff', padding: '0 24px' }}>\n        <div style={{ display: 'flex', alignItems: 'center', height: '100%' }}>\n          <HomeOutlined style={{ color: 'white', fontSize: '24px', marginRight: '12px' }} />\n          <Title level={3} style={{ color: 'white', margin: 0 }}>\n            测试页面1 - 首页\n          </Title>\n        </div>\n      </Header>\n\n      <Content style={{ padding: '24px' }}>\n        <Card>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            <div>\n              <Title level={2}>欢迎来到测试页面1</Title>\n              <Paragraph>\n                这是同域测试的第一个页面，用于测试iframe历史管理功能。\n                您可以点击下方的按钮跳转到其他测试页面，或者使用浏览器的前进后退按钮。\n              </Paragraph>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>当前页面信息</Title>\n              <Row gutter={16}>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面URL\">\n                    <Typography.Text code>{currentUrl}</Typography.Text>\n                  </Card>\n                </Col>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面类型\">\n                    <Typography.Text>测试页面1 - 首页</Typography.Text>\n                  </Card>\n                </Col>\n              </Row>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>导航到其他测试页面</Title>\n              <Space wrap>\n                <Button \n                  type=\"primary\" \n                  icon={<ShoppingOutlined />}\n                  onClick={() => navigateToPage(2)}\n                >\n                  前往产品列表 (页面2)\n                </Button>\n                <Button \n                  icon={<InfoCircleOutlined />}\n                  onClick={() => navigateToPage(3)}\n                >\n                  查看产品详情 (页面3)\n                </Button>\n                <Button \n                  icon={<UserOutlined />}\n                  onClick={() => navigateToPage(4)}\n                >\n                  关于我们 (页面4)\n                </Button>\n              </Space>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>测试说明</Title>\n              <Paragraph>\n                <ul>\n                  <li>点击上方按钮可以跳转到其他测试页面</li>\n                  <li>每个页面都有不同的内容和URL</li>\n                  <li>测试iframe历史管理系统的跳转记录功能</li>\n                  <li>验证后退/前进按钮的正确性</li>\n                </ul>\n              </Paragraph>\n            </div>\n          </Space>\n        </Card>\n      </Content>\n    </Layout>\n  );\n}\n",
+      "__isJSFile": true,
+      "__absFile": "/Users/a1234/www/fix-iframe-history/src/pages/test-page-1.tsx"
+    },
+    "5": {
+      "path": "/test-page-2",
+      "name": "测试页面2",
+      "file": "@/pages/test-page-2.tsx",
+      "id": "5",
+      "absPath": "/test-page-2",
+      "__content": "import React from 'react';\nimport { Layout, Typography, Card, Space, Button, Row, Col, Divider, List } from 'antd';\nimport { ShoppingOutlined, HomeOutlined, InfoCircleOutlined, UserOutlined } from '@ant-design/icons';\n\nconst { Header, Content } = Layout;\nconst { Title, Paragraph } = Typography;\n\nexport default function TestPage2() {\n  const currentUrl = window.location.href;\n  \n  const navigateToPage = (pageNumber: number) => {\n    window.location.href = `/test-page-${pageNumber}`;\n  };\n\n  // 模拟产品数据\n  const products = [\n    { id: 1, name: '产品A', price: '¥99', description: '这是一个优秀的产品A' },\n    { id: 2, name: '产品B', price: '¥199', description: '这是一个优秀的产品B' },\n    { id: 3, name: '产品C', price: '¥299', description: '这是一个优秀的产品C' },\n  ];\n\n  return (\n    <Layout style={{ minHeight: '100vh', background: '#f0f2f5' }}>\n      <Header style={{ background: '#52c41a', padding: '0 24px' }}>\n        <div style={{ display: 'flex', alignItems: 'center', height: '100%' }}>\n          <ShoppingOutlined style={{ color: 'white', fontSize: '24px', marginRight: '12px' }} />\n          <Title level={3} style={{ color: 'white', margin: 0 }}>\n            测试页面2 - 产品列表\n          </Title>\n        </div>\n      </Header>\n\n      <Content style={{ padding: '24px' }}>\n        <Card>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            <div>\n              <Title level={2}>产品列表页面</Title>\n              <Paragraph>\n                这是测试页面2，展示产品列表。您可以查看产品信息，点击按钮跳转到其他页面，\n                或者使用浏览器的前进后退按钮测试历史管理功能。\n              </Paragraph>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>当前页面信息</Title>\n              <Row gutter={16}>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面URL\">\n                    <Typography.Text code>{currentUrl}</Typography.Text>\n                  </Card>\n                </Col>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面类型\">\n                    <Typography.Text>测试页面2 - 产品列表</Typography.Text>\n                  </Card>\n                </Col>\n              </Row>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>产品列表</Title>\n              <List\n                dataSource={products}\n                renderItem={(item) => (\n                  <List.Item>\n                    <List.Item.Meta\n                      title={item.name}\n                      description={item.description}\n                    />\n                    <div>\n                      <Typography.Text strong style={{ color: '#f5222d', fontSize: '16px' }}>\n                        {item.price}\n                      </Typography.Text>\n                    </div>\n                  </List.Item>\n                )}\n              />\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>导航到其他测试页面</Title>\n              <Space wrap>\n                <Button \n                  icon={<HomeOutlined />}\n                  onClick={() => navigateToPage(1)}\n                >\n                  返回首页 (页面1)\n                </Button>\n                <Button \n                  type=\"primary\" \n                  icon={<InfoCircleOutlined />}\n                  onClick={() => navigateToPage(3)}\n                >\n                  查看产品详情 (页面3)\n                </Button>\n                <Button \n                  icon={<UserOutlined />}\n                  onClick={() => navigateToPage(4)}\n                >\n                  关于我们 (页面4)\n                </Button>\n              </Space>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>测试说明</Title>\n              <Paragraph>\n                <ul>\n                  <li>这是产品列表页面，展示了不同的内容</li>\n                  <li>可以点击按钮跳转到其他测试页面</li>\n                  <li>测试iframe历史管理系统对不同页面的记录</li>\n                  <li>验证页面跳转后历史记录的正确性</li>\n                </ul>\n              </Paragraph>\n            </div>\n          </Space>\n        </Card>\n      </Content>\n    </Layout>\n  );\n}\n",
+      "__isJSFile": true,
+      "__absFile": "/Users/a1234/www/fix-iframe-history/src/pages/test-page-2.tsx"
+    },
+    "6": {
+      "path": "/test-page-3",
+      "name": "测试页面3",
+      "file": "@/pages/test-page-3.tsx",
+      "id": "6",
+      "absPath": "/test-page-3",
+      "__content": "import React from 'react';\nimport { Layout, Typography, Card, Space, Button, Row, Col, Divider, Tag, Rate } from 'antd';\nimport { InfoCircleOutlined, HomeOutlined, ShoppingOutlined, UserOutlined } from '@ant-design/icons';\n\nconst { Header, Content } = Layout;\nconst { Title, Paragraph } = Typography;\n\nexport default function TestPage3() {\n  const currentUrl = window.location.href;\n  \n  const navigateToPage = (pageNumber: number) => {\n    window.location.href = `/test-page-${pageNumber}`;\n  };\n\n  return (\n    <Layout style={{ minHeight: '100vh', background: '#f0f2f5' }}>\n      <Header style={{ background: '#fa8c16', padding: '0 24px' }}>\n        <div style={{ display: 'flex', alignItems: 'center', height: '100%' }}>\n          <InfoCircleOutlined style={{ color: 'white', fontSize: '24px', marginRight: '12px' }} />\n          <Title level={3} style={{ color: 'white', margin: 0 }}>\n            测试页面3 - 产品详情\n          </Title>\n        </div>\n      </Header>\n\n      <Content style={{ padding: '24px' }}>\n        <Card>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            <div>\n              <Title level={2}>产品详情页面</Title>\n              <Paragraph>\n                这是测试页面3，展示产品详情信息。这个页面包含了更丰富的内容，\n                用于测试iframe历史管理系统在复杂页面中的表现。\n              </Paragraph>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>当前页面信息</Title>\n              <Row gutter={16}>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面URL\">\n                    <Typography.Text code>{currentUrl}</Typography.Text>\n                  </Card>\n                </Col>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面类型\">\n                    <Typography.Text>测试页面3 - 产品详情</Typography.Text>\n                  </Card>\n                </Col>\n              </Row>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>产品详情</Title>\n              <Row gutter={24}>\n                <Col span={12}>\n                  <Card \n                    cover={\n                      <div style={{ \n                        height: '200px', \n                        background: 'linear-gradient(45deg, #1890ff, #52c41a)', \n                        display: 'flex', \n                        alignItems: 'center', \n                        justifyContent: 'center',\n                        color: 'white',\n                        fontSize: '18px'\n                      }}>\n                        产品图片\n                      </div>\n                    }\n                  >\n                    <Card.Meta\n                      title=\"示例产品\"\n                      description=\"这是一个用于测试的产品详情页面\"\n                    />\n                  </Card>\n                </Col>\n                <Col span={12}>\n                  <Space direction=\"vertical\" size=\"middle\" style={{ width: '100%' }}>\n                    <div>\n                      <Title level={4}>产品特性</Title>\n                      <Space wrap>\n                        <Tag color=\"blue\">高质量</Tag>\n                        <Tag color=\"green\">性价比高</Tag>\n                        <Tag color=\"orange\">用户好评</Tag>\n                        <Tag color=\"red\">热销产品</Tag>\n                      </Space>\n                    </div>\n                    \n                    <div>\n                      <Title level={4}>用户评分</Title>\n                      <Rate disabled defaultValue={4.5} />\n                      <Typography.Text type=\"secondary\" style={{ marginLeft: '8px' }}>\n                        (4.5分，128条评价)\n                      </Typography.Text>\n                    </div>\n\n                    <div>\n                      <Title level={4}>价格信息</Title>\n                      <Typography.Text style={{ fontSize: '24px', color: '#f5222d' }}>\n                        ¥299\n                      </Typography.Text>\n                      <Typography.Text delete style={{ marginLeft: '12px', color: '#999' }}>\n                        ¥399\n                      </Typography.Text>\n                    </div>\n                  </Space>\n                </Col>\n              </Row>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>导航到其他测试页面</Title>\n              <Space wrap>\n                <Button \n                  icon={<HomeOutlined />}\n                  onClick={() => navigateToPage(1)}\n                >\n                  返回首页 (页面1)\n                </Button>\n                <Button \n                  icon={<ShoppingOutlined />}\n                  onClick={() => navigateToPage(2)}\n                >\n                  产品列表 (页面2)\n                </Button>\n                <Button \n                  type=\"primary\" \n                  icon={<UserOutlined />}\n                  onClick={() => navigateToPage(4)}\n                >\n                  关于我们 (页面4)\n                </Button>\n              </Space>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>测试说明</Title>\n              <Paragraph>\n                <ul>\n                  <li>这是产品详情页面，包含更丰富的内容</li>\n                  <li>测试iframe历史管理系统对复杂页面的处理</li>\n                  <li>验证页面跳转后历史记录的完整性</li>\n                  <li>测试后退/前进按钮在复杂页面中的表现</li>\n                </ul>\n              </Paragraph>\n            </div>\n          </Space>\n        </Card>\n      </Content>\n    </Layout>\n  );\n}\n",
+      "__isJSFile": true,
+      "__absFile": "/Users/a1234/www/fix-iframe-history/src/pages/test-page-3.tsx"
+    },
+    "7": {
+      "path": "/test-page-4",
+      "name": "测试页面4",
+      "file": "@/pages/test-page-4.tsx",
+      "id": "7",
+      "absPath": "/test-page-4",
+      "__content": "import React from 'react';\nimport { Layout, Typography, Card, Space, Button, Row, Col, Divider, Avatar, Timeline } from 'antd';\nimport { UserOutlined, HomeOutlined, ShoppingOutlined, InfoCircleOutlined, TeamOutlined, MailOutlined, PhoneOutlined } from '@ant-design/icons';\n\nconst { Header, Content } = Layout;\nconst { Title, Paragraph } = Typography;\n\nexport default function TestPage4() {\n  const currentUrl = window.location.href;\n  \n  const navigateToPage = (pageNumber: number) => {\n    window.location.href = `/test-page-${pageNumber}`;\n  };\n\n  return (\n    <Layout style={{ minHeight: '100vh', background: '#f0f2f5' }}>\n      <Header style={{ background: '#722ed1', padding: '0 24px' }}>\n        <div style={{ display: 'flex', alignItems: 'center', height: '100%' }}>\n          <UserOutlined style={{ color: 'white', fontSize: '24px', marginRight: '12px' }} />\n          <Title level={3} style={{ color: 'white', margin: 0 }}>\n            测试页面4 - 关于我们\n          </Title>\n        </div>\n      </Header>\n\n      <Content style={{ padding: '24px' }}>\n        <Card>\n          <Space direction=\"vertical\" size=\"large\" style={{ width: '100%' }}>\n            <div>\n              <Title level={2}>关于我们</Title>\n              <Paragraph>\n                这是测试页面4，展示公司信息。这个页面包含了团队介绍、联系方式等内容，\n                用于测试iframe历史管理系统在不同类型页面中的表现。\n              </Paragraph>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>当前页面信息</Title>\n              <Row gutter={16}>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面URL\">\n                    <Typography.Text code>{currentUrl}</Typography.Text>\n                  </Card>\n                </Col>\n                <Col span={12}>\n                  <Card size=\"small\" title=\"页面类型\">\n                    <Typography.Text>测试页面4 - 关于我们</Typography.Text>\n                  </Card>\n                </Col>\n              </Row>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>团队介绍</Title>\n              <Row gutter={24}>\n                <Col span={12}>\n                  <Card>\n                    <Card.Meta\n                      avatar={<Avatar size={64} icon={<TeamOutlined />} />}\n                      title=\"开发团队\"\n                      description=\"我们是一支专业的开发团队，致力于为用户提供优质的产品和服务。\"\n                    />\n                  </Card>\n                </Col>\n                <Col span={12}>\n                  <Card>\n                    <Card.Meta\n                      avatar={<Avatar size={64} icon={<UserOutlined />} />}\n                      title=\"产品经理\"\n                      description=\"负责产品规划和用户体验设计，确保产品满足用户需求。\"\n                    />\n                  </Card>\n                </Col>\n              </Row>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>发展历程</Title>\n              <Timeline>\n                <Timeline.Item color=\"green\">\n                  <Title level={5}>2020年</Title>\n                  <Paragraph>公司成立，开始专注于Web开发</Paragraph>\n                </Timeline.Item>\n                <Timeline.Item color=\"blue\">\n                  <Title level={5}>2021年</Title>\n                  <Paragraph>推出首个产品，获得用户好评</Paragraph>\n                </Timeline.Item>\n                <Timeline.Item color=\"red\">\n                  <Title level={5}>2022年</Title>\n                  <Paragraph>团队扩大，产品线丰富</Paragraph>\n                </Timeline.Item>\n                <Timeline.Item>\n                  <Title level={5}>2023年</Title>\n                  <Paragraph>持续创新，服务更多用户</Paragraph>\n                </Timeline.Item>\n              </Timeline>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>联系我们</Title>\n              <Row gutter={24}>\n                <Col span={8}>\n                  <Card size=\"small\">\n                    <Space>\n                      <MailOutlined style={{ color: '#1890ff' }} />\n                      <Typography.Text>contact@example.com</Typography.Text>\n                    </Space>\n                  </Card>\n                </Col>\n                <Col span={8}>\n                  <Card size=\"small\">\n                    <Space>\n                      <PhoneOutlined style={{ color: '#52c41a' }} />\n                      <Typography.Text>400-123-4567</Typography.Text>\n                    </Space>\n                  </Card>\n                </Col>\n                <Col span={8}>\n                  <Card size=\"small\">\n                    <Space>\n                      <TeamOutlined style={{ color: '#fa8c16' }} />\n                      <Typography.Text>在线客服</Typography.Text>\n                    </Space>\n                  </Card>\n                </Col>\n              </Row>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>导航到其他测试页面</Title>\n              <Space wrap>\n                <Button \n                  icon={<HomeOutlined />}\n                  onClick={() => navigateToPage(1)}\n                >\n                  返回首页 (页面1)\n                </Button>\n                <Button \n                  icon={<ShoppingOutlined />}\n                  onClick={() => navigateToPage(2)}\n                >\n                  产品列表 (页面2)\n                </Button>\n                <Button \n                  icon={<InfoCircleOutlined />}\n                  onClick={() => navigateToPage(3)}\n                >\n                  产品详情 (页面3)\n                </Button>\n              </Space>\n            </div>\n\n            <Divider />\n\n            <div>\n              <Title level={4}>测试说明</Title>\n              <Paragraph>\n                <ul>\n                  <li>这是关于我们页面，包含团队和公司信息</li>\n                  <li>测试iframe历史管理系统对信息页面的处理</li>\n                  <li>验证页面跳转后历史记录的准确性</li>\n                  <li>测试完整的页面导航流程</li>\n                </ul>\n              </Paragraph>\n            </div>\n          </Space>\n        </Card>\n      </Content>\n    </Layout>\n  );\n}\n",
+      "__isJSFile": true,
+      "__absFile": "/Users/a1234/www/fix-iframe-history/src/pages/test-page-4.tsx"
+    }
+  },
+  "apiRoutes": {},
+  "hasSrcDir": true,
+  "npmClient": "pnpm",
+  "umi": {
+    "version": "4.5.3",
+    "name": "Umi Max",
+    "importSource": "@umijs/max",
+    "cliName": "max"
+  },
+  "bundleStatus": {
+    "done": false
+  },
+  "mfsuBundleStatus": {
+    "done": false
+  },
+  "react": {
+    "version": "18.3.1",
+    "path": "/Users/a1234/www/fix-iframe-history/node_modules/react"
+  },
+  "react-dom": {
+    "version": "18.3.1",
+    "path": "/Users/a1234/www/fix-iframe-history/node_modules/react-dom"
+  },
+  "appJS": {
+    "path": "/Users/a1234/www/fix-iframe-history/src/app.tsx",
+    "exports": [
+      "getGlobalHistoryManager",
+      "getInitGlobalHistoryManager",
+      "onRouteChange",
+      "render"
+    ]
+  },
+  "locale": "C",
+  "globalCSS": [],
+  "globalJS": [],
+  "overridesCSS": [],
+  "bundler": "webpack",
+  "framework": "react",
+  "typescript": {
+    "tsVersion": "5.9.3",
+    "tslibVersion": "2.8.1"
+  },
+  "faviconFiles": [],
+  "port": 8000,
+  "host": "0.0.0.0",
+  "ip": "192.168.1.17"
+}
